@@ -3,7 +3,7 @@ Welcome to the Kiscord wiki!
 # Kiscord Design Documents
 
 * [MVP List](https://github.com/keychained/Kiscord/wiki/MVP-List)
-* [Schema]
+* [Schema](https://github.com/keychained/Kiscord/wiki/Schema)
 * [Sample State]
 * [Backend Routes]
 * [Frontend Routes and Components]
