@@ -4,6 +4,6 @@ Welcome to the Kiscord wiki!
 
 * [MVP List](https://github.com/keychained/Kiscord/wiki/MVP-List)
 * [Schema](https://github.com/keychained/Kiscord/wiki/Schema)
-* [Sample State]
+* [Sample State](https://github.com/keychained/Kiscord/wiki/Sample-State)
 * [Backend Routes]
 * [Frontend Routes and Components]
