@@ -2,7 +2,7 @@ Welcome to the Kiscord wiki!
 
 # Kiscord Design Documents
 
-* [MVP List]
+* [MVP List] (https://github.com/keychained/Kiscord/wiki/MVP-List)
 * [Schema]
 * [Sample State]
 * [Backend Routes]
