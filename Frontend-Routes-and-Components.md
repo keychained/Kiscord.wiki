@@ -4,13 +4,13 @@ The Components are structured as follows:
 
    * `Root`
       * `App`
-         * `NavBar`
+         * `Greeting`
          * (main component goes here)
 
 The following routes, defined in `App`, will render components from `NavBar`
 
 * /
-   * Splash
+   * Greeting
 * /login
    * SessionForm
 * /signup
