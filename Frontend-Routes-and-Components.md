@@ -5,7 +5,6 @@ The Components are structured as follows:
    * `Root`
       * `App`
          * `Greeting`
-         * (main component goes here)
 
 The following routes, defined in `App`, will render components from `NavBar`
 
