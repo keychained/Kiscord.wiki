@@ -26,11 +26,7 @@ The following routes, defined in `App`, will render components from `NavBar`
    * MessageIndex
 * /api/messages/:channel_id/new
    * MessageForm
-* /api/messages/:message_id/edit
-   * MessageForm
 * /api/servers/new
-   * ServerForm
-* /api/servers/:id/edit
    * ServerForm
 * /api/channels/:server_id/new
    * ChannelForm
